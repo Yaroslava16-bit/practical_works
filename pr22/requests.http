@@ -1,0 +1,26 @@
+### Получить все книги (Пагинация)
+GET http://localhost:3000/api/books?page=1&limit=5
+
+### Получить автора с его книгами
+GET http://localhost:3000/api/authors/1
+
+### Создать автора
+POST http://localhost:3000/api/authors
+Content-Type: application/json
+
+{
+  "name": "Стив Джобс",
+  "bio": "Основатель Apple"
+}
+
+### Создать книгу
+POST http://localhost:3000/api/books
+Content-Type: application/json
+
+{
+  "title": "Биография Стива Джобса",
+  "author_id": 3,
+  "category_id": 2,
+  "year": 2011,
+  "isbn": "555-666"
+}
