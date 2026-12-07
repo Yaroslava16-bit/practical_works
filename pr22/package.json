@@ -1,0 +1,16 @@
+{
+  "name": "database-practice",
+  "version": "1.0.0",
+  "description": "Database practice with SQLite and Knex",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "migrate": "knex migrate:latest",
+    "seed": "knex seed:run"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "knex": "^3.0.1",
+    "sqlite3": "^5.1.6"
+  }
+}
