@@ -1,0 +1,23 @@
+### Получить список задач
+GET http://localhost:5000/api/items
+
+### Создать задачу
+POST http://localhost:5000/api/items
+Content-Type: application/json
+
+{
+  "title": "Новая задача",
+  "description": "Описание задачи"
+}
+
+### Обновить задачу (ID=1)
+PUT http://localhost:5000/api/items/1
+Content-Type: application/json
+
+{
+  "title": "Обновленная задача",
+  "completed": true
+}
+
+### Удалить задачу (ID=1)
+DELETE http://localhost:5000/api/items/1
